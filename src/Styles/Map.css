@@ -1,0 +1,8 @@
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+}
+
+.leaflet-control-zoom {
+  top: 20px !important; /* increase this to move them further down */
+}
